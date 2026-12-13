@@ -1,8 +1,8 @@
 # Emberfall Reliquary — 36 cards · 14 enemy kinds · 3 bosses · 12 relics · 3 acts / 21 floors · 2 endings
 
-![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/RealOverGrow/makefun-emberfall-reliquary/rank.svg)
-![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/RealOverGrow/makefun-emberfall-reliquary/reward.svg)
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/RealOverGrow/makefun-emberfall-reliquary/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/RealOverGrow/makefun-emberfall-reliquary/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete, original roguelike deckbuilder that plays offline in a desktop browser.
 You are **Wren, Ember Custodian**, climbing a burning reliquary: draft cards after
